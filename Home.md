@@ -7,3 +7,4 @@
 #### Week 2 (September 16th - 22nd, 2018)
 * Learning and exploring ways to recompile and test a linux kernel.
 * Reading the paper at https://ieeexplore.ieee.org/stamp/stamp.jsp?arnumber=7947857
+* Installing Flent in Ubuntu 18.04 LTS running Kernel version 4.15.0-34-generic
