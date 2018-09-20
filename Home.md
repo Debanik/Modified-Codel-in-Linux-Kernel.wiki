@@ -9,3 +9,4 @@
 * Reading the paper at https://ieeexplore.ieee.org/stamp/stamp.jsp?arnumber=7947857
 * Installing Flent in Ubuntu 18.04 LTS running Kernel version 4.15.0-34-generic
 * Installing the Ubuntu packages netperf and iperf and installing matplotlib using pip/pip3
+* Reading Flent documentation at https://flent.org/contents.html
