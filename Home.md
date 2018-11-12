@@ -21,3 +21,10 @@
 * Compiled the entire kernel 4.15.0-34 without facing any compile time errors.
 * Unsolved issues: 1) Testing kernel code without compilation of entire kernel.
                    2) How to plug the new kernel inside the testbed machines.
+#### week 5 (October 28st - November 3rd, 2018)
+* Modified scripts that need to run on client.
+* First hands on with Flent TestBed.
+#### week 6 (November 4th - November 10th, 2018)
+* Ran testing on the Flent testbed for the both CoDel and Modified Codel for both TCP and UDP flows.
+* Obtained the results in the form of flent.gz files.
+* Started preparing documentation.
